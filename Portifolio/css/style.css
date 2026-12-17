@@ -111,8 +111,24 @@ body {
     border-radius: 8px;
 
     box-decoration-break: clone;
-    -webkit-box-decoration-break: clone;
+   
 }
+
+/* Link Certificados */
+.marca-texto2 {
+    background-color: rgba(30, 112, 85, 0.664);
+    color: #ffffff;
+    padding: 1px 8px;
+    border-radius: 8px;
+    text-decoration: none;
+    box-decoration-break: clone;
+    transition: color 0.3s ease; /* Deixa a troca de cor suave */
+}
+
+.marca-texto2:hover {
+    color: #7ad9ff; /* Nova cor ao passar o mouse */
+}
+
 
 /* ------------------------- Projetos ------------------------- */  
 
@@ -208,7 +224,7 @@ body {
     padding: 12px 20px;
     border: none;
     border-radius: 25px;
-    background: #6c45a8;
+    background: #7d52be;
     color: white;
     font-size: 14px;
     cursor: pointer;
@@ -216,7 +232,7 @@ body {
 }
 
 .botao-musica:hover {
-    background: #8b62c9;
+    background: #9578df;
     transform: scale(1.05);
 }
 
@@ -235,13 +251,13 @@ body {
 /* CAIXA DO AVISO */
 .caixa-musica {
     width: 100%;
-    max-width: 400px;
-    padding: 30px;
+    max-width: 350px;
+    padding: 30px 0;
     border-radius: 20px;
-    background: #201b2c;
+    background: #4b3d6b;
     color: white;
     text-align: center;
-    box-shadow: 0 0 25px rgba(140, 90, 200, 0.3);
+    margin-left: 40px;
 }
 
 .icone-musica {

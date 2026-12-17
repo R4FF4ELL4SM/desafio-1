@@ -1,6 +1,5 @@
-// ======================================
-// ELEMENTOS DO HTML
-// ======================================
+
+// Música e Sons do Site //
 
 const musica = document.getElementById("musica");
 const botaoMusica = document.getElementById("botao-musica");
@@ -11,9 +10,7 @@ const negarMusica = document.getElementById("negar-musica");
 
 musica.volume = 0.02; // Define o volume da música 
 
-// ======================================
-// ATUALIZAR TEXTO DO BOTÃO DE MÚSICA
-// ======================================
+// ATUALIZAR TEXTO DO BOTÃO DE MÚSICA //
 
 function atualizarBotaoMusica() {
     if (musica.paused) {
@@ -23,17 +20,13 @@ function atualizarBotaoMusica() {
     }
 }
 
-// ======================================
-// FECHAR AVISO DA MÚSICA
-// ======================================
+// FECHAR AVISO DA MÚSICA // 
 
 function fecharAviso() {
     avisoMusica.classList.add("escondido");
 }
 
-// ======================================
-// PERMITIR MÚSICA
-// ======================================
+// PERMITIR MÚSICA // 
 
 permitirMusica.addEventListener("click", async () => {
     fecharAviso();
@@ -47,17 +40,13 @@ permitirMusica.addEventListener("click", async () => {
     atualizarBotaoMusica();
 });
 
-// ======================================
-// NEGAR MÚSICA
-// ======================================
+// NEGAR MÚSICA //
 
 negarMusica.addEventListener("click", () => {
     fecharAviso();
 });
 
-// ======================================
-// BOTÃO TOCAR / PAUSAR
-// ======================================
+// BOTÃO TOCAR / PAUSAR //
 
 botaoMusica.addEventListener("click", async () => {
     if (musica.paused) {
@@ -73,17 +62,12 @@ botaoMusica.addEventListener("click", async () => {
     atualizarBotaoMusica();
 });
 
-// ======================================
-// ATUALIZAR BOTÃO QUANDO A MÚSICA MUDAR
-// ======================================
+// ATUALIZAR BOTÃO QUANDO A MÚSICA MUDAR // 
 
 musica.addEventListener("play", atualizarBotaoMusica);
 musica.addEventListener("pause", atualizarBotaoMusica);
 
-
-// ======================================
-// NAVEGAÇÃO SEM RECARREGAR A PÁGINA
-// ======================================
+// NAVEGAÇÃO SEM RECARREGAR A PÁGINA //
 
 // Área onde o conteúdo das páginas será atualizado
 const conteudo = document.getElementById("conteudo");
@@ -144,10 +128,7 @@ async function carregarPagina(url, adicionarHistorico = true) {
     }
 }
 
-
-// ======================================
-// IDENTIFICAR CLIQUES NOS LINKS
-// ======================================
+// IDENTIFICAR CLIQUES NOS LINKS //
 
 document.addEventListener("click", (evento) => {
 
@@ -174,18 +155,14 @@ document.addEventListener("click", (evento) => {
     carregarPagina(link.href);
 });
 
-
-// ======================================
-// BOTÕES VOLTAR E AVANÇAR DO NAVEGADOR
-// ======================================
+// BOTÕES VOLTAR E AVANÇAR DO NAVEGADOR // 
 
 window.addEventListener("popstate", () => {
     carregarPagina(location.href, false);
 });
 
-// ======================================
-// SOM AO PASSAR O MOUSE NOS BOTÕES
-// ======================================
+
+// SOM AO PASSAR O MOUSE NOS BOTÕES // 
 
 const somHover = document.getElementById("som-hover");
 
@@ -205,7 +182,7 @@ document.addEventListener("mouseover", (evento) => {
         return;
     }
 
-    // Pula os primeiros 0,25 segundos do áudio
+    // Pula os primeiros 0,95 segundos do áudio
     somHover.currentTime = 0.95;
 
     somHover.play().catch(erro => {
