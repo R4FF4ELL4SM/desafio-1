@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página de Links</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+
+
+<main id="conteudo">
+    <div class="container">
+        <div class="conteudo">
+        <img src="imgs/foto.jpg" alt="Minha Foto" class="foto-perfil">
+
+        <h2>Rafaella Silva Mendes</h2>
+        <p>Desenvolvedor Front-End no Programa Trilhas</p>
+        </div>
+
+
+        <div class="botoes-grupo">
+            <a href="sobre.html" data-page="" class="botao">Sobre Mim</a>
+            <a href="projetos.html" data-page="" class="botao">Projetos</a>
+            <a href="certificados.html" data-page="" class="botao">Certificados</a>
+        </div>
+
+
+        <div class="redes-sociais">
+            <a href="https://github.com/R4FF4ELL4SM" target="_blank" class="btn-redondo">
+                <img src="imgs/github-logo.svg" alt="GitHub">
+            </a>
+        
+            <a href="https://linkedin.com" target="_blank" class="btn-redondo">
+                <img src="imgs/LinkedIn_icon.svg.webp" alt="LinkedIn">
+            </a>
+        </div>
+    </div>
+</main>
+
+
+
+    <!-- Música / Aviso Música -->
+
+    <audio id="musica" loop>
+        <source src="sons/Frutiger-aero.mp3" type="audio/mpeg">
+        Seu navegador não suporta o elemento de áudio.
+    </audio>
+
+    <button id="botao-musica" class="botao-musica">Tocar Música</button>
+
+    <div id="aviso-musica" class="modal-musica">
+        <div class="caixa-musica">
+            <div class="icone-musica">♫</div>
+            <h2>Permitir músicas do site?</h2>
+
+            <div class="botoes-musica">
+                <button id="permitir-musica" class="botao">Permitir</button>
+                <button id="negar-musica" class="botao">Negar</button> 
+            </div>
+        </div>
+    </div>  
+
+    <audio id="som-hover" src="sons/Bolha.mp3" preload="auto"></audio>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
